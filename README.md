@@ -4,7 +4,7 @@
 
 `mall-api-automation` 是一个个人独立设计与实现的商城接口自动化测试项目，测试对象为开源商城系统 [macrozheng/mall](https://github.com/macrozheng/mall)。项目基于 Python、pytest 和 requests，覆盖 Portal 前台与 Admin 后台核心接口，并结合数据库校验、Allure 测试报告和 Jenkins 持续集成完成自动化验证。
 
-## 项目亮点
+## 项目实现
 
 - 按 API、业务辅助、工作流、断言和测试用例进行分层，降低接口调用与业务场景之间的耦合。
 - 覆盖登录、商品、购物车、收货地址、优惠券、积分、订单、支付、发货和确认收货等核心流程。
