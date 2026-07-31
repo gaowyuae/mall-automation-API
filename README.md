@@ -47,7 +47,8 @@ mall-api-automation/
 
 ## Allure 与 Jenkins 效果
 
-![Jenkins 基线运行的 Allure 测试报告](docs/assets/allure-jenkins-baseline.png)
+<img width="2198" height="1234" alt="allure-jenkins-baseline" src="https://github.com/user-attachments/assets/ff5ee664-9f59-46ad-af8c-70c1f251463b" />
+
 
 本次 Jenkins 基线运行共执行 94 条自动化用例，覆盖 Portal 前台接口 83 条、Admin 后台接口 10 条及端到端集成场景 1 条；其中 60 条通过、34 条未通过，流水线已完成测试执行并生成 Allure 与 JUnit 报告。未通过结果包括 19 条接口行为与预期不一致、14 条已分类产品缺陷和 1 条数据库问题，主要集中在异常参数未拦截、越权访问、库存重复扣减、积分与优惠券数据不一致，以及服务端 500/SQL 异常等场景。
 
